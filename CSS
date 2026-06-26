@@ -1,0 +1,317 @@
+/* Meridian Valley Country Club Custom CSS */
+
+/* ===== Brand Variables ===== */
+:root {
+  --mvcc-navy: #304961;
+  --mvcc-navy-dark: #233747;
+  --mvcc-silver: #d7dce0;
+  --mvcc-light-silver: #f4f6f7;
+  --mvcc-white: #ffffff;
+  --mvcc-charcoal: #2f3437;
+  --mvcc-muted: #6f7a80;
+  --mvcc-border: #d9dee2;
+  --mvcc-radius: 14px;
+  --mvcc-shadow: 0 8px 22px rgba(48, 73, 97, 0.14);
+}
+
+/* ===== General Page Styling ===== */
+body {
+  font-family: "Georgia", "Times New Roman", serif;
+  background-color: var(--mvcc-light-silver);
+  color: var(--mvcc-charcoal);
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+/* ===== Headings ===== */
+h1, h2, h3, h4 {
+  color: var(--mvcc-navy);
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  margin-bottom: 0.5em;
+}
+
+h1 {
+  font-size: 2.8rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+h2 {
+  font-size: 2rem;
+  border-bottom: 2px solid var(--mvcc-silver);
+  padding-bottom: 0.35em;
+}
+
+/* ===== Links ===== */
+a {
+  color: var(--mvcc-navy);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+a:hover {
+  color: var(--mvcc-navy-dark);
+  text-decoration: underline;
+}
+
+/* ===== Header / Hero Section ===== */
+.mvcc-hero {
+  background: linear-gradient(
+    rgba(48, 73, 97, 0.88),
+    rgba(48, 73, 97, 0.88)
+  ),
+  url("YOUR-IMAGE-URL-HERE");
+  background-size: cover;
+  background-position: center;
+  color: var(--mvcc-white);
+  text-align: center;
+  padding: 90px 24px;
+}
+
+.mvcc-hero h1 {
+  color: var(--mvcc-white);
+  margin-bottom: 12px;
+}
+
+.mvcc-hero p {
+  font-size: 1.2rem;
+  max-width: 720px;
+  margin: 0 auto;
+  color: var(--mvcc-light-silver);
+}
+
+/* ===== Main Container ===== */
+.mvcc-container {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 50px 24px;
+}
+
+/* ===== Buttons ===== */
+.mvcc-button,
+button,
+input[type="submit"] {
+  display: inline-block;
+  background-color: var(--mvcc-navy);
+  color: var(--mvcc-white);
+  padding: 13px 26px;
+  border: none;
+  border-radius: 999px;
+  font-family: inherit;
+  font-size: 0.95rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.mvcc-button:hover,
+button:hover,
+input[type="submit"]:hover {
+  background-color: var(--mvcc-navy-dark);
+  color: var(--mvcc-white);
+  text-decoration: none;
+  transform: translateY(-2px);
+}
+
+/* Secondary Button */
+.mvcc-button-secondary {
+  background-color: transparent;
+  color: var(--mvcc-navy);
+  border: 2px solid var(--mvcc-navy);
+}
+
+.mvcc-button-secondary:hover {
+  background-color: var(--mvcc-navy);
+  color: var(--mvcc-white);
+}
+
+/* ===== Cards ===== */
+.mvcc-card {
+  background-color: var(--mvcc-white);
+  border: 1px solid var(--mvcc-border);
+  border-radius: var(--mvcc-radius);
+  padding: 28px;
+  box-shadow: var(--mvcc-shadow);
+  margin-bottom: 28px;
+}
+
+.mvcc-card h3 {
+  margin-top: 0;
+  font-size: 1.45rem;
+}
+
+.mvcc-card p {
+  color: var(--mvcc-muted);
+}
+
+/* ===== Event Cards ===== */
+.mvcc-event-card {
+  background-color: var(--mvcc-white);
+  border-left: 6px solid var(--mvcc-navy);
+  border-radius: var(--mvcc-radius);
+  padding: 24px 28px;
+  margin-bottom: 22px;
+  box-shadow: var(--mvcc-shadow);
+}
+
+.mvcc-event-date {
+  color: var(--mvcc-navy);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-size: 0.9rem;
+}
+
+.mvcc-event-title {
+  font-size: 1.55rem;
+  color: var(--mvcc-charcoal);
+  margin: 8px 0;
+}
+
+.mvcc-event-details {
+  color: var(--mvcc-muted);
+  font-size: 1rem;
+}
+
+/* ===== Navigation ===== */
+.mvcc-nav {
+  background-color: var(--mvcc-navy);
+  padding: 16px 24px;
+  text-align: center;
+}
+
+.mvcc-nav a {
+  color: var(--mvcc-white);
+  margin: 0 16px;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  letter-spacing: 1px;
+}
+
+.mvcc-nav a:hover {
+  color: var(--mvcc-silver);
+  text-decoration: none;
+}
+
+/* ===== Forms ===== */
+input,
+textarea,
+select {
+  width: 100%;
+  padding: 13px 15px;
+  border: 1px solid var(--mvcc-border);
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 1rem;
+  margin-bottom: 16px;
+  background-color: var(--mvcc-white);
+  color: var(--mvcc-charcoal);
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  outline: none;
+  border-color: var(--mvcc-navy);
+  box-shadow: 0 0 0 3px rgba(48, 73, 97, 0.16);
+}
+
+label {
+  color: var(--mvcc-navy);
+  font-weight: 700;
+  display: block;
+  margin-bottom: 6px;
+}
+
+/* ===== Announcement Banner ===== */
+.mvcc-announcement {
+  background-color: var(--mvcc-navy);
+  color: var(--mvcc-white);
+  text-align: center;
+  padding: 14px 24px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.mvcc-announcement a {
+  color: var(--mvcc-white);
+  text-decoration: underline;
+}
+
+/* ===== Footer ===== */
+.mvcc-footer {
+  background-color: var(--mvcc-navy-dark);
+  color: var(--mvcc-light-silver);
+  text-align: center;
+  padding: 38px 24px;
+  font-size: 0.95rem;
+}
+
+.mvcc-footer a {
+  color: var(--mvcc-white);
+}
+
+.mvcc-footer a:hover {
+  color: var(--mvcc-silver);
+}
+
+/* ===== Image Styling ===== */
+.mvcc-image {
+  width: 100%;
+  border-radius: var(--mvcc-radius);
+  box-shadow: var(--mvcc-shadow);
+}
+
+/* ===== Utility Classes ===== */
+.mvcc-text-center {
+  text-align: center;
+}
+
+.mvcc-navy-section {
+  background-color: var(--mvcc-navy);
+  color: var(--mvcc-white);
+  padding: 55px 24px;
+}
+
+.mvcc-navy-section h2,
+.mvcc-navy-section h3 {
+  color: var(--mvcc-white);
+}
+
+.mvcc-silver-section {
+  background-color: var(--mvcc-light-silver);
+  padding: 55px 24px;
+}
+
+/* ===== Mobile Responsive ===== */
+@media screen and (max-width: 768px) {
+  h1 {
+    font-size: 2.1rem;
+  }
+
+  h2 {
+    font-size: 1.65rem;
+  }
+
+  .mvcc-hero {
+    padding: 65px 20px;
+  }
+
+  .mvcc-nav a {
+    display: block;
+    margin: 10px 0;
+  }
+
+  .mvcc-card,
+  .mvcc-event-card {
+    padding: 22px;
+  }
+
+  .mvcc-container {
+    padding: 36px 18px;
+  }
+}
